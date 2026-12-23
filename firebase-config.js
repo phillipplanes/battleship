@@ -11,4 +11,4 @@ const firebaseConfig = {
   messagingSenderId: "864562056211",
   appId: "1:864562056211:web:3be20121b20c8a538703e6",
   measurementId: "G-0S04DSH0BH"
-};
+};firebase.initializeApp(firebaseConfig);
